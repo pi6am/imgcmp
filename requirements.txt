@@ -1,0 +1,6 @@
+numpy
+Pillow
+matplotlib
+scipy
+scikit-image  # For advanced image metrics
+opencv-python  # For better color space conversions (optional)
